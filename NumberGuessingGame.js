@@ -4,12 +4,12 @@ let guess = Number(prompt("Guess the number (1-10)"));
 
 // Writing conditions here
 
-if(guess == 7){
+if (guess == secretNumber) {
     console.log("Correct Guess!");
 }
-else if(guess>7){
+else if (guess > secretNumber) {
     console.log("Too High!");
 }
-else if(guess<7){
-    console.log("Too Low!")
+else {
+    console.log("Too Low!");
 }
